@@ -19,6 +19,10 @@ Now install PHP5.6 and dependencies.
 ```bash
 sudo apt-get install php5.6-gd php5.6-mysql
 ```
+And PHP itself so that your browser can access the site later.
+```bash
+sudo apt install php libapache2-mod-php
+```
 ```bash
 sudo apt-get install apache2
 ```
