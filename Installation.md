@@ -104,6 +104,12 @@ $secret = "Recaptcha_privatekey_here";
 ?>
 ```
 ## Login
+```bash
+sudo systemctl start apache2
+sudo systemctl enable apache2  // start on startup
+sudo nano /etc/apache2/apache2.conf
+
+```
 ```
 username = piWallet
 password = changeme
